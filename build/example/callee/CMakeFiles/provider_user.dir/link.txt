@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -rdynamic CMakeFiles/provider_user.dir/userservice.cc.o CMakeFiles/provider_user.dir/__/user.pb.cc.o -o ../../../bin/provider_user   -L/home/xsl/MPRPC/MPRPC/lib  -Wl,-rpath,/home/xsl/MPRPC/MPRPC/lib ../../../lib/libmprpc.a -lprotobuf -lmuduo_net -lmuduo_base -lpthread -lzookeeper_mt 

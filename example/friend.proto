@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+
+package xsl;
+option cc_generic_services = true;
+
+message ResultCode {
+    int32 errcode = 1;
+    bytes errmsg = 2;
+}
+message User
+{
+    uint32 id = 1;
+    bytes name = 2;
+    enum Gender
+    {
+        Male = 0;
+        Famale = 1;
+    };
+    Gender gender = 3;
+}
+
+
+message GetFriendListsRequest 
+{
+    uint32 id = 1;
+}
+
+message GetFriendListsResponse
+{
+    ResultCode result = 1;
+    repeated User friends = 2;
+    
+}
+
+service FriendServiceRpc
+{
+    rpc GetFriendLists(GetFriendListsRequest) returns(GetFriendListsResponse);
+}

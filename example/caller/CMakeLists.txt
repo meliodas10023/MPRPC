@@ -1,0 +1,6 @@
+set(SRC_LIST calluserservice.cc ../user.pb.cc)
+set(FRIEND_SRC_LIST callfriendservice.cc ../friend.pb.cc)
+add_executable(call_user ${SRC_LIST} )
+add_executable(call_friend ${FRIEND_SRC_LIST})
+target_link_libraries(call_user mprpc protobuf)
+target_link_libraries(call_friend mprpc protobuf)

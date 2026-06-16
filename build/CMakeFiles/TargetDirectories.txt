@@ -1,0 +1,15 @@
+/home/xsl/MPRPC/MPRPC/build/CMakeFiles/edit_cache.dir
+/home/xsl/MPRPC/MPRPC/build/CMakeFiles/rebuild_cache.dir
+/home/xsl/MPRPC/MPRPC/build/src/CMakeFiles/mprpc.dir
+/home/xsl/MPRPC/MPRPC/build/src/CMakeFiles/edit_cache.dir
+/home/xsl/MPRPC/MPRPC/build/src/CMakeFiles/rebuild_cache.dir
+/home/xsl/MPRPC/MPRPC/build/example/CMakeFiles/edit_cache.dir
+/home/xsl/MPRPC/MPRPC/build/example/CMakeFiles/rebuild_cache.dir
+/home/xsl/MPRPC/MPRPC/build/example/callee/CMakeFiles/provider_user.dir
+/home/xsl/MPRPC/MPRPC/build/example/callee/CMakeFiles/provider_friend.dir
+/home/xsl/MPRPC/MPRPC/build/example/callee/CMakeFiles/edit_cache.dir
+/home/xsl/MPRPC/MPRPC/build/example/callee/CMakeFiles/rebuild_cache.dir
+/home/xsl/MPRPC/MPRPC/build/example/caller/CMakeFiles/call_user.dir
+/home/xsl/MPRPC/MPRPC/build/example/caller/CMakeFiles/call_friend.dir
+/home/xsl/MPRPC/MPRPC/build/example/caller/CMakeFiles/edit_cache.dir
+/home/xsl/MPRPC/MPRPC/build/example/caller/CMakeFiles/rebuild_cache.dir
